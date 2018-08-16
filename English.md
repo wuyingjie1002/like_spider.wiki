@@ -78,24 +78,24 @@ Returns: the tag content and the tag attributes that need to be obtained, the li
 
 Example:
 
-content = '''
-<div class = "c1">
-	<img src = "test">
-	<p class = "p1">
-		<img src = 'imgsrc1'>
-		<a href = "href1">text1</a>
-	</p>
-	<a href = "test1">test1</a>
-	<p class = "p1">
-		<img src = 'imgsrc2'>
-		<a href = "href2">text2</a>
-	</p>
-	<a href = "test2">test2</a>
-	<p class = "p2">
-		<img src = 'imgsrc3'>
-		<a href = "href3">text3</a>
-	</p>
-</div>'''
+`content = '''`
+`<div class = "c1">`
+	`<img src = "test">`
+	`<p class = "p1">`
+		`<img src = 'imgsrc1'>`
+		`<a href = "href1">text1</a>`
+	`</p>`
+	`<a href = "test1">test1</a>`
+	`<p class = "p1">`
+		`<img src = 'imgsrc2'>`
+		`<a href = "href2">text2</a>`
+	`</p>`
+	`<a href = "test2">test2</a>`
+	`<p class = "p2">`
+		`<img src = 'imgsrc3'>`
+		`<a href = "href3">text3</a>`
+	`</p>`
+`</div>'''`
 
 I want to get the src attribute of the img tag in the p tag of each class="p1". The code is as follows:
 
