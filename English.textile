@@ -194,7 +194,7 @@ Parameter:
 data: the data to be saved, the list type
 fileName: excel file name
 
-data = [[1,2,3],[4,5,6]]
+data = [ [1,2,3],[4,5,6] ]
 excel.saveFile(data, 'test.xlsx')
 
 
