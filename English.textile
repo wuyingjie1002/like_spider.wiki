@@ -1,4 +1,4 @@
-Welcome to the like_spider wiki!
+like spider framework instructions
 
 ###############################################################################################
 1.Configuration file description
