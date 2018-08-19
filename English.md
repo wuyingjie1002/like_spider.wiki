@@ -5,7 +5,7 @@ config.py: This file gets the file of the current project configuration when the
 
 config_example.py: This file is your current project configuration file. You need to copy this file to your development directory and change it to the configuration required by the current project. The file name is best to use config_ plus the project name, for example: config_spider1.py
 
-Mysql database configuration
+### Mysql database configuration
 
 DB_HOST: database host name
 
@@ -19,11 +19,19 @@ DB_NAME: database name
 
 DB_CHARSET: database character set
 
-Proxy settings
+### Http request configuration
 
-HEADERS: Proxy User-Agent, this parameter is a list type, you can configure multiple, randomly select one when accessing
+TIME_OUT: request expiration time, unit: second
 
-PROXIES: Proxy ip, this parameter is a list type, you can configure multiple, randomly select one when accessing
+HEADERS: proxy User-Agent, this parameter is a list type, you can configure multiple, randomly select one when accessing.
+
+PROXIES: proxy ip, this parameter is a list type, you can configure multiple, randomly select one when accessing.
+
+PHANTOMJS: absolute path of phantomjs, if you do not need to get the webpage after javascript is running, you can ignore this.
+
+WAIT_TIME: webdriver waits for the page to finish loading, unit: second.
+
+### File generation configuration
 
 LOG_DIR: Program execution log, if enabled, to ensure write access to this directory
 
