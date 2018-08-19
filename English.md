@@ -66,6 +66,12 @@ Parameters and return content are the same as the get function
 
 `res = req.post('http://xxx.xxx.xxx', data = {'test':'test'})`
 
+### (3).final: webdriver loads and runs the javascript inside the page and returns the final web content.
+
+The parameter is only url, ibid.
+
+`res = req.final('http://xxx.xxx.xxx')`
+
 
 ## 3.Html extraction instructions
 html.py
