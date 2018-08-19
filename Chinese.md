@@ -5,7 +5,7 @@ config.py: 此文件为框架执行时获取当前项目配置的文件, 无需�
 
 config_example.py: 此文件为你的当前项目配置文件, 你需要复制此文件到你的开发目录, 并修改成当前项目需要的配置, 文件名称最好用config_加上项目名称, 例如: config_spider1.py
 
-mysql数据库配置
+### mysql数据库配置
 
 DB_HOST: 数据库主机名
 
@@ -19,7 +19,7 @@ DB_NAME: 数据库名称
 
 DB_CHARSET: 数据库字符集
 
-http请求配置
+### http请求配置
 
 TIME_OUT: 请求过期时间, 单位: 秒
 
@@ -31,7 +31,7 @@ PHANTOMJS: phantomjs的绝对路径, 如果你不需要获取js运行后网页�
 
 WAIT_TIME: webdriver等待页面加载完成的时间, 单位: 秒
 
-文件生成配置
+### 文件生成配置
 
 LOG_DIR: 程序执行日志, 如果开启, 要保证此目录有写入权限
 
