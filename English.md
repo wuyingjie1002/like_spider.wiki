@@ -40,7 +40,7 @@ EXCEL_DIR: excel file storage directory, if enabled, to ensure that this directo
 Note: In the actual development process, when you need to import like_spider, you need to import config_spider1 first, the name here is the name of the configuration file you copied and modified, pay attention to your directory hierarchy when importing.
 
 
-## 2.Http request description
+## 2.Http request description(Simulated login is automatically implemented using the Session class of requests.)
 request.py
 
 First, instantiate the Request object
@@ -55,6 +55,8 @@ Parameter:
 url: access url, string type, this parameter must pass
 
 data: the data to be transferred, the dictionary type, for example: {'test': 'test'}, no data can not pass this parameter
+
+referer: source url, string type, no data can not pass this parameter
 
 returns: get the page content, access failure will return an empty string
 
