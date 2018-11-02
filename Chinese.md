@@ -40,7 +40,7 @@ EXCEL_DIR: excel文件存储目录, 如果开启, 要保证此目录有写入权
 注意: 在实际开发过程中, 在需要import like_spider的时候, 需要先import config_spider1, 此处的名称就是你复制修改后的配置文件名称, 导入时注意你的目录层级
 
 
-## 2.http请求说明
+## 2.http请求说明（使用了requests的Session类，可自动实现模拟登录）
 request.py
 
 首先, 实例化Request对象
@@ -54,6 +54,8 @@ request.py
 url: 访问url, 字符串类型, 此参数必传
 
 data: 传送的数据, 字典类型, 例如:{'test':'test'}, 无数据可不传此参数
+
+referer：来源url，字符串类型，可以不传此参数
 
 返回: 得到到页面内容, 访问失败会返回空字符串
 
