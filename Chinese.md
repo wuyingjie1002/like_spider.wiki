@@ -27,7 +27,9 @@ HEADERS: 代理User-Agent, 此参数为列表类型, 可以配置多个, 访问�
 
 PROXIES: 代理ip, 此参数为列表类型, 可以配置多个, 访问时会随机抽取一个
 
-PHANTOMJS: phantomjs的绝对路径, 如果你不需要获取js运行后网页内容, 可以忽略此项
+PHANTOMJS: 此参数已失效
+
+FIREFOX_DRIVER: FireFox浏览器驱动geckodriver的绝对路径, 如果你不需要获取js运行后网页内容, 可以忽略此项
 
 WAIT_TIME: webdriver等待页面加载完成的时间, 单位: 秒
 
