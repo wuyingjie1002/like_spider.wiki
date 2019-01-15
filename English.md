@@ -27,7 +27,9 @@ HEADERS: proxy User-Agent, this parameter is a list type, you can configure mult
 
 PROXIES: proxy ip, this parameter is a list type, you can configure multiple, randomly select one when accessing.
 
-PHANTOMJS: absolute path of phantomjs, if you do not need to get the webpage after javascript is running, you can ignore this.
+PHANTOMJS: this parameter has expired.
+
+FIREFOX_DRIVER: absolute path of firefoxdriver geckodriver, if you do not need to get the webpage after javascript is running, you can ignore this.
 
 WAIT_TIME: webdriver waits for the page to finish loading, unit: second.
 
