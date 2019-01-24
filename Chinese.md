@@ -271,7 +271,7 @@ col: 列数, 整数类型, 此参数必传
 
 `value = excel.getValue(1, 2)`
 
-### (4).saveFile函数: 将数据存储到excel文件中
+### (4).saveFile函数: 将数据存储到excel文件中，数据最终将保存到文件的第一个sheet中
 
 参数:
 
@@ -282,7 +282,7 @@ fileName: excel文件名称, 字符串类型, 此参数必传
 `data = [[1,2,3],[4,5,6]]`
 `excel.saveFile(data, '/home/test.xlsx')`
 
-### (5).appendFile函数: 向excel文件中追加数据
+### (5).appendFile函数: 向excel文件中追加数据，数据最终将保存到文件的第一个sheet中
 
 参数:
 
@@ -290,7 +290,7 @@ data: 要追加的数据, 列表类型, 此参数必传
 
 fileName: excel文件名称, 字符串类型, 此参数必传
 
-sheet: 原有数据的sheet名称, 字符串类型, 此参数不传默认追加到第一个sheet
+sheet: 原有数据的sheet名称, 字符串类型, 此参数不传默认获取第一个sheet的数据
 
 `data = [[1,2,3],[4,5,6]]`
 `excel.appendFile(data, '/home/test.xlsx')`
