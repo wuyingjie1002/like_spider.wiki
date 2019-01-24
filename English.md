@@ -35,9 +35,9 @@ WAIT_TIME: webdriver waits for the page to finish loading, unit: second.
 
 ### File generation configuration
 
-LOG_DIR: Program execution log, if enabled, to ensure write access to this directory
+LOG_DIR: Program execution log, if enabled, to ensure write access to this directory.
 
-EXCEL_DIR: excel file storage directory, if enabled, to ensure that this directory has write permission
+EXCEL_DIR: this parameter has expired.
 
 Note: In the actual development process, when you need to import like_spider, you need to import config_spider1 first, the name here is the name of the configuration file you copied and modified, pay attention to your directory hierarchy when importing.
 
