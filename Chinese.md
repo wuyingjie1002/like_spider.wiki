@@ -75,6 +75,20 @@ referer: 来源url，字符串类型，可以不传此参数
 
 `res = req.final('http://xxx.xxx.xxx')`
 
+### (4).downloadImg函数: 下载图片
+
+参数:
+
+url: 图片url, 字符串类型, 此参数必传
+
+fileName: 图片名称，字符串类型, 此参数必传
+
+referer: 来源url，字符串类型，可以不传此参数
+
+无返回数据
+
+`req.downloadImg('http://xxx.xxx.xxx', '/home/test.jpg')`
+
 
 ## 3.html提取说明
 html.py
