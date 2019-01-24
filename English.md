@@ -193,9 +193,9 @@ Instantiate a Mysql object
 
 Parameter:
 
-sql: sql statement, string type
+sql: sql statement, string type, this parameter must pass
 
-data: parameters to be replaced in the sql statement, tuple type
+data: parameters to be replaced in the sql statement, tuple type, this parameter must pass
 
 Returns: the new primary key id value generated after mysql insert
 
