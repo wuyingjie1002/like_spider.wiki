@@ -37,7 +37,7 @@ WAIT_TIME: webdriver等待页面加载完成的时间, 单位: 秒
 
 LOG_DIR: 程序执行日志, 如果开启, 要保证此目录有写入权限
 
-EXCEL_DIR: excel文件存储目录, 如果开启, 要保证此目录有写入权限
+EXCEL_DIR: 此参数已失效
 
 注意: 在实际开发过程中, 在需要import like_spider的时候, 需要先import config_spider1, 此处的名称就是你复制修改后的配置文件名称, 导入时注意你的目录层级
 
