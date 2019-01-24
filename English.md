@@ -76,6 +76,20 @@ The parameter is only url, ibid.
 
 `res = req.final('http://xxx.xxx.xxx')`
 
+### (4).downloadImg: download image
+
+Parameter:
+
+url: image url, string type, this parameter must pass
+
+fileName: image name, string type, this parameter must pass
+
+referer: source url, string type, no data can not pass this parameter
+
+no return data
+
+`req.downloadImg('http://xxx.xxx.xxx', '/home/test.jpg')`
+
 
 ## 3.Html extraction instructions
 html.py
