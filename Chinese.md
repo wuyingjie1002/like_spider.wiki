@@ -234,7 +234,33 @@ excel.py
 `from like_spider import Excel`
 `excel = Excel()`
 
-### (1).saveFile函数: 将数据存储到excel文件中, 并且会自动生成月份以及日期目录, 方便管理
+### (1).loadFile函数: 加载excel文件
+
+参数:
+
+fileName: excel文件名称
+
+`excel.loadFile('/home/test.xlsx')`
+
+### (2).loadSheet函数: 加载excel文件的某个sheet
+
+参数:
+
+sheet: sheet名称
+
+`excel.loadSheet('sheet1')`
+
+### (3).getValue函数: 获取某行某列的单位值
+
+参数:
+
+row: 行数
+
+col: 列数
+
+`value = excel.getValue(1, 2)`
+
+### (4).saveFile函数: 将数据存储到excel文件中
 
 参数:
 
@@ -243,7 +269,18 @@ data: 要保存的数据, 列表类型
 fileName: excel文件名称
 
 `data = [[1,2,3],[4,5,6]]`
-`excel.saveFile(data, 'test.xlsx')`
+`excel.saveFile(data, '/home/test.xlsx')`
+
+### (5).appendFile函数: 向excel文件中追加数据
+
+参数:
+
+data: 要追加的数据, 列表类型
+
+fileName: excel文件名称
+
+`data = [[1,2,3],[4,5,6]]`
+`excel.appendFile(data, '/home/test.xlsx')`
 
 
 注意: 在实际开发中, 实例化各个对象的时候, 可以
