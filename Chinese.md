@@ -238,7 +238,11 @@ excel.py
 
 参数:
 
-fileName: excel文件名称
+fileName: excel文件名称, 字符串类型, 此参数必传
+
+得到的类内属性:
+
+self.sheets: excel文件所有sheet名称
 
 `excel.loadFile('/home/test.xlsx')`
 
@@ -246,7 +250,12 @@ fileName: excel文件名称
 
 参数:
 
-sheet: sheet名称
+sheet: sheet名称, 字符串类型, 此参数必传
+
+得到的类内属性:
+
+self.rows: excel文件总行数
+self.cols: excel文件总列数
 
 `excel.loadSheet('sheet1')`
 
@@ -254,9 +263,11 @@ sheet: sheet名称
 
 参数:
 
-row: 行数
+row: 行数, 整数类型, 此参数必传
 
-col: 列数
+col: 列数, 整数类型, 此参数必传
+
+返回: 某行某列的单位值
 
 `value = excel.getValue(1, 2)`
 
@@ -264,9 +275,9 @@ col: 列数
 
 参数:
 
-data: 要保存的数据, 列表类型
+data: 要保存的数据, 列表类型, 此参数必传
 
-fileName: excel文件名称
+fileName: excel文件名称, 字符串类型, 此参数必传
 
 `data = [[1,2,3],[4,5,6]]`
 `excel.saveFile(data, '/home/test.xlsx')`
@@ -275,9 +286,11 @@ fileName: excel文件名称
 
 参数:
 
-data: 要追加的数据, 列表类型
+data: 要追加的数据, 列表类型, 此参数必传
 
-fileName: excel文件名称
+fileName: excel文件名称, 字符串类型, 此参数必传
+
+sheet: 原有数据的sheet名称, 字符串类型, 此参数不传默认追加到第一个sheet
 
 `data = [[1,2,3],[4,5,6]]`
 `excel.appendFile(data, '/home/test.xlsx')`
