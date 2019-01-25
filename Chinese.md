@@ -299,7 +299,7 @@ sheet: 原有数据的sheet名称, 字符串类型, 此参数不传默认获取�
 ## 6.firefox无头模式操作说明（需要配置FIREFOX_DRIVER参数，以及安装firefox浏览器）
 fireFox.py
 
-实例化Excel对象
+实例化FireFox对象
 `from like_spider import FireFox`
 `ff = FireFox()`
 
