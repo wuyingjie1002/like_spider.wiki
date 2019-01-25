@@ -255,6 +255,7 @@ sheet: sheet名称, 字符串类型, 此参数必传
 得到的类内属性:
 
 self.rows: excel文件总行数
+
 self.cols: excel文件总列数
 
 `excel.loadSheet('sheet1')`
