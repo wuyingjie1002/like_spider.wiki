@@ -329,7 +329,121 @@ sleepTime: 需要等待的时间, 整数类型, 此参数可不传
 
 self.content: 页面当前内容
 
-`ff.click('//div[1]')`
+`ff.click('//div[1]', sleepTime = 20)`
+
+### (3).moveTo函数: 鼠标移至某个元素
+
+参数:
+
+elementXpath: 需要移至的元素（xpath语法）, 字符串类型, 此参数必传
+
+waitElementXpath: 需要等待出现的元素（xpath语法）, 字符串类型, 此参数可不传
+
+sleepTime: 需要等待的时间, 整数类型, 此参数可不传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.moveTo('//div[1]', sleepTime = 20)`
+
+### (4).scrollTo函数: 页面滚动到某个位置
+
+参数:
+
+xpos: x轴坐标, 整数类型, 此参数必传
+
+ypos: y轴坐标, 整数类型, 此参数必传
+
+waitElementXpath: 需要等待出现的元素（xpath语法）, 字符串类型, 此参数可不传
+
+sleepTime: 需要等待的时间, 整数类型, 此参数可不传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.scrollTo(0, 200, sleepTime = 20)`
+
+### (5).scrollToBottom函数: 页面滚动到最底部
+
+参数:
+
+waitElementXpath: 需要等待出现的元素（xpath语法）, 字符串类型, 此参数可不传
+
+sleepTime: 需要等待的时间, 整数类型, 此参数可不传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.scrollToBottom(sleepTime = 20)`
+
+### (6).setValue函数: 设置某个元素的value属性，例如input
+
+参数:
+
+elementXpath: 需要设置的元素（xpath语法）, 字符串类型, 此参数必传
+
+value: 需要设置的值, 字符串或整数类型, 此参数必传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.setValue('//input[1]', '123')`
+
+### (7).setText函数: 设置某个元素的html内容
+
+参数:
+
+elementXpath: 需要设置的元素（xpath语法）, 字符串类型, 此参数必传
+
+value: 需要设置的值, 字符串或整数类型, 此参数必传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.setText('//a[1]', '123')`
+
+### (8).switchToFrame函数: 切换到frame
+
+参数:
+
+elementXpath: frame元素（xpath语法）, 字符串类型, 此参数必传
+
+sleepTime: 需要等待的时间, 整数类型, 此参数可不传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.switchToFrame('//iframe[1]')`
+
+### (9).returnToPage函数: 从frame中切换到主页面
+
+参数:
+
+sleepTime: 需要等待的时间, 整数类型, 此参数可不传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.returnToPage()`
+
+### (10).screenShot函数: 截屏并生成图片
+
+参数:
+
+fileName: 图片名称, 字符串类型, 此参数必传
+
+`ff.screenShot('/home/test.png')`
+
+### (11).quit函数: 退出firefox，获取到需要数据后要执行此函数，节省内存，应与load函数对应使用
+
+`ff.quit()`
 
 
 注意: 在实际开发中, 实例化各个对象的时候, 可以
@@ -337,7 +451,7 @@ self.content: 页面当前内容
 然后根据需要实例化对象
 
 
-## 6.通用函数说明
+## 7.通用函数说明
 
 ### (1).filterTag函数: 把字符串中的某个html标签全部清除
 参数:
