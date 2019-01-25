@@ -296,6 +296,41 @@ sheet: 原有数据的sheet名称, 字符串类型, 此参数不传默认获取�
 `data = [[1,2,3],[4,5,6]]`
 `excel.appendFile(data, '/home/test.xlsx')`
 
+## 6.firefox无头模式操作说明（需要配置FIREFOX_DRIVER参数，以及安装firefox浏览器）
+fireFox.py
+
+实例化Excel对象
+`from like_spider import FireFox`
+`ff = FireFox()`
+
+### (1).load函数: 打开firefox加载某个链接
+
+参数:
+
+url: 链接, 字符串类型, 此参数必传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.load('http://xxx.xxx.xxx')`
+
+### (2).click函数: 鼠标点击某个元素
+
+参数:
+
+elementXpath: 需要点击的元素（xpath语法）, 字符串类型, 此参数必传
+
+waitElementXpath: 需要等待出现的元素（xpath语法）, 字符串类型, 此参数可不传
+
+sleepTime: 需要等待的时间, 整数类型, 此参数可不传
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.click('//div[1]')`
+
 
 注意: 在实际开发中, 实例化各个对象的时候, 可以
 `from like_spider import *`
