@@ -295,6 +295,155 @@ sheet: the sheet name of the original data, string type, if this parameter is no
 `data = [[1,2,3],[4,5,6]]`
 `excel.appendFile(data, '/home/test.xlsx')`
 
+## 6.Firefox headless mode operation instructions (need to configure FIREFOX_DRIVER parameters, and install firefox browser)
+fireFox.py
+
+Instantiate an FireFox object
+
+`from like_spider import FireFox`
+`ff = FireFox()`
+
+### (1).load: open firefox to load a link
+
+Parameter:
+
+url: the url that needs to be loaded, string type, this parameter must pass
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.load('http://xxx.xxx.xxx')`
+
+### (2).click: mouse click on an element
+
+Parameter:
+
+elementXpath: the element that needs to be clicked (xpath syntax), string type, this parameter must pass
+
+waitElementXpath: need to wait for the element to appear (xpath syntax), string type, this parameter can not be passed
+
+sleepTime: time to wait, integer type, this parameter can not be passed
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.click('//div[1]', sleepTime = 20)`
+
+### (3).moveTo: mouse move to an element
+
+Parameter:
+
+elementXpath: the element to move to (xpath syntax), string type, this parameter must pass
+
+waitElementXpath: need to wait for the element to appear (xpath syntax), string type, this parameter can not be passed
+
+sleepTime: time to wait, integer type, this parameter can not be passed
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.moveTo('//div[1]', sleepTime = 20)`
+
+### (4).scrollTo: page scrolls to a location
+
+Parameter:
+
+xpos: X-axis coordinate, integer type, this parameter must pass
+
+ypos: Y-axis coordinate, integer type, this parameter must pass
+
+waitElementXpath: need to wait for the element to appear (xpath syntax), string type, this parameter can not be passed
+
+sleepTime: time to wait, integer type, this parameter can not be passed
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.scrollTo(0, 200, sleepTime = 20)`
+
+### (5).scrollToBottom: page scrolls to the bottom
+
+Parameter:
+
+waitElementXpath: need to wait for the element to appear (xpath syntax), string type, this parameter can not be passed
+
+sleepTime: time to wait, integer type, this parameter can not be passed
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.scrollToBottom(sleepTime = 20)`
+
+### (6).setValue: set the value attribute of an element, such as input
+
+Parameter:
+
+elementXpath: the element that need to be set (xpath syntax), string type, this parameter must pass
+
+value: the value to be set, string or integer type, this parameter must pass
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.setValue('//input[1]', '123')`
+
+### (7).setText: set the html content of an element
+
+Parameter:
+
+elementXpath: the element that need to be set (xpath syntax), string type, this parameter must pass
+
+value: the value to be set, string or integertype, this parameter must pass
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.setText('//a[1]', '123')`
+
+### (8).switchToFrame: switch to frame
+
+Parameter:
+
+elementXpath: the frame element (xpath syntax), string type, this parameter must pass
+
+sleepTime: time to wait, integer type, this parameter can not be passed
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.switchToFrame('//iframe[1]')`
+
+### (9).returnToPage: switch from the frame to the main page
+
+Parameter:
+
+sleepTime: time to wait, integer type, this parameter can not be passed
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.returnToPage()`
+
+### (10).screenShot: take a screenshot and generate a picture
+
+Parameter:
+
+fileName: the image name, string or integertype, this parameter must pass
+
+`ff.screenShot('/home/test.png')`
+
+### (11).quit: exit firefox, get this function after getting the data needed, save memory, should be used corresponding to load function
+
+`ff.quit()`
 
 Note: In actual development, when instantiating each object, you can
 
@@ -303,7 +452,7 @@ Note: In actual development, when instantiating each object, you can
 Then instantiate the object as needed
 
 
-## 6.General function description
+## 7.General function description
 
 ### (1).filterTag: Clear all html tags in the string
 Parameter:
