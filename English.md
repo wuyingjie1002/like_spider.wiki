@@ -233,16 +233,67 @@ Instantiate an Excel object
 `from like_spider import Excel`
 `excel = Excel()`
 
-### (1).saveFile: store data in excel file, and automatically generate month and date directory for easy management
+### (1).loadFile: load excel file
 
 Parameter:
 
-data: the data to be saved, the list type
+fileName: excel file name, string type, this parameter must pass
 
-fileName: excel file name
+Class attribute:
+
+self.sheets: all sheet names of the excel file
+
+`excel.loadFile('/home/test.xlsx')`
+
+### (2).loadSheet: load a sheet of excel file
+
+Parameter:
+
+sheet: sheet name, string type, this parameter must pass
+
+Class attribute:
+
+self.rows: the total number of Excel file lines
+
+self.cols: the total number of columns in the excel file
+
+`excel.loadSheet('sheet1')`
+
+### (3).getValue: get the unit value of a column of a row
+
+Parameter:
+
+row: number of rows, integer type, this parameter must pass
+
+col: number of columns, integer type, this parameter must pass
+
+Returns: the unit value of a column of a row
+
+`value = excel.getValue(1, 2)`
+
+### (4).saveFile: store data in excel file, and the data will eventually be saved to the first sheet of the file
+
+Parameter:
+
+data: the data to be saved, list type, this parameter must pass
+
+fileName: excel file name, string type, this parameter must pass
 
 `data = [[1,2,3],[4,5,6]]`
-`excel.saveFile(data, 'test.xlsx')`
+`excel.saveFile(data, '/home/test.xlsx')`
+
+### (5).appendFile: append data to the excel file, the data will eventually be saved to the first sheet of the file
+
+Parameter:
+
+data: the data to append, list type, this parameter must pass
+
+fileName: excel file name, string type, this parameter must pass
+
+sheet: the sheet name of the original data, string type, if this parameter is not passed, the data of the first sheet will be obtained by default
+
+`data = [[1,2,3],[4,5,6]]`
+`excel.appendFile(data, '/home/test.xlsx')`
 
 
 Note: In actual development, when instantiating each object, you can
