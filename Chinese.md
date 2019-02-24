@@ -453,24 +453,17 @@ fileName: 图片名称, 字符串类型, 此参数必传
 
 ## 7.通用函数说明
 
-### (1).filterTag函数: 把字符串中的某个html标签全部清除
-参数:
-
-tagName: 标签名称
-
-sourceStr: 来源字符串
-
-### (2).filterBlankChar函数: 把字符串中的空白字符全部清除
+### (1).filterBlankChar函数: 把字符串中的空白字符全部清除
 参数:
 
 sourceStr: 来源字符串
 
-### (3).escapeString函数: 把字符串中的特殊字符全部转义
+### (2).escapeString函数: 把字符串中的特殊字符全部转义
 参数:
 
 sourceStr: 来源字符串
 
-### (4).executeLog函数: 生成程序执行日志, 自动创建月份目录, 日志文件按日期命名
+### (3).executeLog函数: 生成程序执行日志, 自动创建月份目录, 日志文件按日期命名
 参数:
 
 content: 要记录到日志文件的信息
