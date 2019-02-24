@@ -454,24 +454,17 @@ Then instantiate the object as needed
 
 ## 7.General function description
 
-### (1).filterTag: Clear all html tags in the string
-Parameter:
-
-tagName: tag name
-
-sourceStr: source string
-
-### (2).filterBlankChar: Clear all whitespace characters in the string
+### (1).filterBlankChar: Clear all whitespace characters in the string
 Parameter:
 
 sourceStr: source string
 
-### (3).escapeString: Escape all special characters in the string
+### (2).escapeString: Escape all special characters in the string
 Parameter:
 
 sourceStr: source string
 
-### (4).executeLog: Generate program execution log, automatically create month directory, log file named by date
+### (3).executeLog: Generate program execution log, automatically create month directory, log file named by date
 Parameter:
 
 content: information to log to the log file
