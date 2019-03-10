@@ -467,3 +467,10 @@ sourceStr: 来源字符串
 参数:
 
 content: 要记录到日志文件的信息
+
+### (4).zipCompress函数: 将单个或多个文件打包成zip压缩包
+参数:
+
+fileList: 文件路径列表
+
+outputPath: 生成的压缩包路径
