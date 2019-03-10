@@ -468,3 +468,10 @@ sourceStr: source string
 Parameter:
 
 content: information to log to the log file
+
+### (4).zipCompress: Package single or multiple files into a zip archive
+Parameter:
+
+fileList: file path list
+
+outputPath: generated compressed package path
