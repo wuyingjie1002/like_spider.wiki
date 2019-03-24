@@ -315,7 +315,15 @@ self.content: 页面当前内容
 
 `ff.load('http://xxx.xxx.xxx')`
 
-### (2).click函数: 鼠标点击某个元素
+### (2).refresh函数: 刷新当前页面
+
+得到的类内属性:
+
+self.content: 页面当前内容
+
+`ff.refresh()`
+
+### (3).click函数: 鼠标点击某个元素
 
 参数:
 
@@ -331,7 +339,7 @@ self.content: 页面当前内容
 
 `ff.click('//div[1]', sleepTime = 20)`
 
-### (3).moveTo函数: 鼠标移至某个元素
+### (4).moveTo函数: 鼠标移至某个元素
 
 参数:
 
@@ -347,7 +355,7 @@ self.content: 页面当前内容
 
 `ff.moveTo('//div[1]', sleepTime = 20)`
 
-### (4).scrollTo函数: 页面滚动到某个位置
+### (5).scrollTo函数: 页面滚动到某个位置
 
 参数:
 
@@ -365,7 +373,7 @@ self.content: 页面当前内容
 
 `ff.scrollTo(0, 200, sleepTime = 20)`
 
-### (5).scrollToBottom函数: 页面滚动到最底部
+### (6).scrollToBottom函数: 页面滚动到最底部
 
 参数:
 
@@ -379,7 +387,7 @@ self.content: 页面当前内容
 
 `ff.scrollToBottom(sleepTime = 20)`
 
-### (6).setValue函数: 设置某个元素的value属性，例如input
+### (7).setValue函数: 设置某个元素的value属性，例如input
 
 参数:
 
@@ -393,7 +401,7 @@ self.content: 页面当前内容
 
 `ff.setValue('//input[1]', '123')`
 
-### (7).setText函数: 设置某个元素的html内容
+### (8).setText函数: 设置某个元素的html内容
 
 参数:
 
@@ -407,7 +415,7 @@ self.content: 页面当前内容
 
 `ff.setText('//a[1]', '123')`
 
-### (8).switchToFrame函数: 切换到frame
+### (9).switchToFrame函数: 切换到frame
 
 参数:
 
@@ -421,7 +429,7 @@ self.content: 页面当前内容
 
 `ff.switchToFrame('//iframe[1]')`
 
-### (9).returnToPage函数: 从frame中切换到主页面
+### (10).returnToPage函数: 从frame中切换到主页面
 
 参数:
 
@@ -433,7 +441,7 @@ self.content: 页面当前内容
 
 `ff.returnToPage()`
 
-### (10).screenShot函数: 截屏并生成图片
+### (11).screenShot函数: 截屏并生成图片
 
 参数:
 
@@ -441,7 +449,7 @@ fileName: 图片名称, 字符串类型, 此参数必传
 
 `ff.screenShot('/home/test.png')`
 
-### (11).quit函数: 退出firefox，获取到需要数据后要执行此函数，节省内存，应与load函数对应使用
+### (12).quit函数: 退出firefox，获取到需要数据后要执行此函数，节省内存，应与load函数对应使用
 
 `ff.quit()`
 
