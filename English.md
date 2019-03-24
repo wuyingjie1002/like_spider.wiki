@@ -315,7 +315,15 @@ self.content: current content of the page
 
 `ff.load('http://xxx.xxx.xxx')`
 
-### (2).click: mouse click on an element
+### (2).refresh: browser refresh page
+
+Class attribute:
+
+self.content: current content of the page
+
+`ff.refresh()`
+
+### (3).click: mouse click on an element
 
 Parameter:
 
@@ -331,7 +339,7 @@ self.content: current content of the page
 
 `ff.click('//div[1]', sleepTime = 20)`
 
-### (3).moveTo: mouse move to an element
+### (4).moveTo: mouse move to an element
 
 Parameter:
 
@@ -347,7 +355,7 @@ self.content: current content of the page
 
 `ff.moveTo('//div[1]', sleepTime = 20)`
 
-### (4).scrollTo: page scrolls to a location
+### (5).scrollTo: page scrolls to a location
 
 Parameter:
 
@@ -365,7 +373,7 @@ self.content: current content of the page
 
 `ff.scrollTo(0, 200, sleepTime = 20)`
 
-### (5).scrollToBottom: page scrolls to the bottom
+### (6).scrollToBottom: page scrolls to the bottom
 
 Parameter:
 
@@ -379,7 +387,7 @@ self.content: current content of the page
 
 `ff.scrollToBottom(sleepTime = 20)`
 
-### (6).setValue: set the value attribute of an element, such as input
+### (7).setValue: set the value attribute of an element, such as input
 
 Parameter:
 
@@ -393,7 +401,7 @@ self.content: current content of the page
 
 `ff.setValue('//input[1]', '123')`
 
-### (7).setText: set the html content of an element
+### (8).setText: set the html content of an element
 
 Parameter:
 
@@ -407,7 +415,7 @@ self.content: current content of the page
 
 `ff.setText('//a[1]', '123')`
 
-### (8).switchToFrame: switch to frame
+### (9).switchToFrame: switch to frame
 
 Parameter:
 
@@ -421,7 +429,7 @@ self.content: current content of the page
 
 `ff.switchToFrame('//iframe[1]')`
 
-### (9).returnToPage: switch from the frame to the main page
+### (10).returnToPage: switch from the frame to the main page
 
 Parameter:
 
@@ -433,7 +441,7 @@ self.content: current content of the page
 
 `ff.returnToPage()`
 
-### (10).screenShot: take a screenshot and generate a picture
+### (11).screenShot: take a screenshot and generate a picture
 
 Parameter:
 
@@ -441,7 +449,7 @@ fileName: the image name, string or integertype, this parameter must pass
 
 `ff.screenShot('/home/test.png')`
 
-### (11).quit: exit firefox, get this function after getting the data needed, save memory, should be used corresponding to load function
+### (12).quit: exit firefox, get this function after getting the data needed, save memory, should be used corresponding to load function
 
 `ff.quit()`
 
