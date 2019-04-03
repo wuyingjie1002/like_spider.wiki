@@ -309,6 +309,8 @@ fireFox.py
 
 url: 链接, 字符串类型, 此参数必传
 
+sleepTime: 需要等待的时间, 整数类型, 此参数可不传
+
 得到的类内属性:
 
 self.content: 页面当前内容
@@ -316,6 +318,10 @@ self.content: 页面当前内容
 `ff.load('http://xxx.xxx.xxx')`
 
 ### (2).refresh函数: 刷新当前页面
+
+参数:
+
+sleepTime: 需要等待的时间, 整数类型, 此参数可不传
 
 得到的类内属性:
 
