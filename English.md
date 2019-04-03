@@ -309,6 +309,8 @@ Parameter:
 
 url: the url that needs to be loaded, string type, this parameter must pass
 
+sleepTime: time to wait, integer type, this parameter can not be passed
+
 Class attribute:
 
 self.content: current content of the page
@@ -316,6 +318,10 @@ self.content: current content of the page
 `ff.load('http://xxx.xxx.xxx')`
 
 ### (2).refresh: browser refresh page
+
+Parameter:
+
+sleepTime: time to wait, integer type, this parameter can not be passed
 
 Class attribute:
 
