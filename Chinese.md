@@ -305,7 +305,7 @@ fireFox.py
 
 参数:
 
-show: 显示浏览器窗口, 布尔类型, 此参数可不传，默认为False
+show: 显示浏览器窗口, 布尔类型, 此参数可不传, 默认为False
 
 `ff = FireFox(True)`
 
