@@ -303,6 +303,12 @@ Instantiate an FireFox object
 `from like_spider import FireFox`
 `ff = FireFox()`
 
+Parameter:
+
+show: display browser window, bool type, this parameter can not be passed, the default is False
+
+`ff = FireFox(True)`
+
 ### (1).load: open firefox to load a link
 
 Parameter:
