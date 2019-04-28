@@ -303,6 +303,12 @@ fireFox.py
 `from like_spider import FireFox`
 `ff = FireFox()`
 
+参数:
+
+show: 显示浏览器窗口, 布尔类型, 此参数可不传，默认为False
+
+`ff = FireFox(True)`
+
 ### (1).load函数: 打开firefox加载某个链接
 
 参数:
